@@ -169,7 +169,7 @@ On first launch, macOS will prompt for **Screen Recording** (`螢幕與系統音
 2. Enable **StarVBridge** (`Step3_StarVBridge`).
 3. Quit and relaunch `Step3_StarVBridge.app` for the permission to take effect.
 
-### Step 6 — Start Using / 開始使用
+### Step 7 — Start Using / 開始使用
 
 Verify the following in the **StarVBridge** control panel:
 
