@@ -134,7 +134,7 @@ Wait until you see `Streaming 3DoF quaternions to UDP 127.0.0.1:29555` and live 
 
 > **Important**: Keep the glasses stationary for ~0.5 seconds during startup so the gyro bias calibration completes cleanly, and **wait ~0.5 seconds** after the stream starts before launching the Swift app.
 
-### Step 3 — Build & Launch StarVBridge App / 編譯並啟動應用程式
+### Step 3 — Build StarVBridge App (Optional) / 編譯應用程式 （選用）
 
 In a second Terminal tab/window (after waiting ~0.5 seconds from Step 2):
 
@@ -157,7 +157,11 @@ cd [StarVBridge 的路徑]/StarVBridge/Step1_MetalQuad && ./build_and_run.sh
 cd [StarVBridge 的路徑]/StarVBridge/Step2_VirtualDisplay && ./build_and_run.sh
 ```
 
-### Step 5 — Grant Permissions / 授予系統權限
+### Step 5 - Launch StarVBridge App / 啟動應用程式
+
+Open /StarVBridge/Step3_StarVBridge.app
+
+### Step 6 — Grant Permissions / 授予系統權限
 
 On first launch, macOS will prompt for **Screen Recording** (`螢幕與系統音訊錄製`) permission:
 
