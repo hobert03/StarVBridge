@@ -241,7 +241,7 @@ Verify the following in the **StarVBridge** control panel:
 
 ## Credits & Development / 開發與致謝
 
-- **Google Antigravity**: `SpaceWalkerProto` V2 architecture and primary Swift/Metal/Virtual Display implementation.
+- **Google Antigravity**: `StarVBridge` V2 architecture and primary Swift/Metal/Virtual Display implementation.
 - **Gemini Tasks**: V1 Python IMU Driver (`mac_starv_imu.py`) development and V2 debugging.
 - **Gemini Chat**: Architecture design and technical guidance.
 - **Project Maintainer**: Project direction, hardware testing, and integration.
