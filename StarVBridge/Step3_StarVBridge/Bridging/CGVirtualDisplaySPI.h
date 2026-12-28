@@ -10,9 +10,14 @@ NS_ASSUME_NONNULL_BEGIN
 @property (nonatomic, readonly) unsigned int width;
 @property (nonatomic, readonly) unsigned int height;
 @property (nonatomic, readonly) double refreshRate;
+@property (nonatomic) unsigned int transferFunction;
 - (instancetype)initWithWidth:(unsigned int)width
                        height:(unsigned int)height
                   refreshRate:(double)refreshRate;
+- (instancetype)initWithWidth:(unsigned int)width
+                       height:(unsigned int)height
+                  refreshRate:(double)refreshRate
+             transferFunction:(unsigned int)transferFunction;
 @end
 
 @interface CGVirtualDisplaySettings : NSObject

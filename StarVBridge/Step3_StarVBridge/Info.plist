@@ -3,22 +3,28 @@
 <plist version="1.0">
 <dict>
     <key>CFBundleExecutable</key>
-    <string>Step3_StarVBridge</string>
+    <string>StarVBridge</string>
     <key>CFBundleIdentifier</key>
     <string>com.starv.starvbridge.step3</string>
     <key>CFBundleDisplayName</key>
     <string>StarVBridge</string>
     <key>CFBundleName</key>
     <string>StarVBridge</string>
+    <key>CFBundleIconFile</key>
+    <string>AppIcon</string>
     <key>CFBundlePackageType</key>
     <string>APPL</string>
     <key>CFBundleShortVersionString</key>
-    <string>0.1</string>
+    <string>3.0.0</string>
     <key>CFBundleVersion</key>
-    <string>1</string>
+    <string>300</string>
+    <key>LSApplicationCategoryType</key>
+    <string>public.app-category.utilities</string>
     <key>LSMinimumSystemVersion</key>
-    <string>14.0</string>
+    <string>14.2</string>
     <key>NSHighResolutionCapable</key>
     <true/>
+    <key>NSAudioCaptureUsageDescription</key>
+    <string>StarVBridge 需要擷取系統音訊，以進行專為 StarV View (AAC2408 + AW88166) 雙揚聲器設計的開放式空間音訊渲染。</string>
 </dict>
 </plist>
